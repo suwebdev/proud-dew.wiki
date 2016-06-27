@@ -12,8 +12,10 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 **Requirements Documents:**
 
+* [[Content Presentation Requirements | content-presentation-requirements]]
 * [[Server Requirements | server-requirements]]
 * [[User Profile Requirements | user-profile-requirements]]
+* [[User Review Requirements | user-review-requirements]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
