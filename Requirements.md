@@ -26,9 +26,9 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
-* [[test 1 | about-page-user-stories]]
-* [[test 2 | about-page-user-stories]]
-* [[test 3 | about-page-user-stories]]
+* [[test 1 | user-stories-about-page]]
+* [[test 2 | user-stories-about-page#US-2]]
+* [[test 3 | user-stories-about-page#US-1]]
 
 
 
