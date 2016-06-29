@@ -27,8 +27,8 @@ Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
 * [[test 1 | user-stories-about-page]]
-* [[test 2 | user-stories-about-page#US-8]]
-* [[test 3 | user-stories-about-page](#US-8)]
+* [[test 2 | user-stories-about-page#us-8]]
+* [[test 3 | user-stories-about-page](#us-8)]
 
 
 
