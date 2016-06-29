@@ -14,6 +14,10 @@ The purpose of this project is to create an engaging online archive of poetry an
 
 Please explore all of the pages in this Wiki to review all of the information available about this project.
 
+## Planning Links
+
+* [7 week schedule - One Note](https://onedrive.live.com/redir?page=view&resid=A075000D25B43771!32337&authkey=!AJ1EShqjPPuWnF8)
+
 ## Miscellaneous Links
 
 ### Editing Wiki
