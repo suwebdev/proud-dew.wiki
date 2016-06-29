@@ -1,4 +1,4 @@
-### US-1
+## US-1
 
 ### User Story: Viewing the Contact Page
 
