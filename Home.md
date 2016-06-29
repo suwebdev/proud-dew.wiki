@@ -12,6 +12,8 @@ The purpose of this project is to create an engaging online archive of poetry an
 
 Please explore all of the pages in this Wiki to review all of the information available about this project.
 
-## Helpful Miscellaneous Links
+## Miscellaneous Links
+
+### Editing Wiki
 
 * [Markdown Cheatsheet - adam p](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
