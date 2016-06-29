@@ -12,15 +12,15 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 **Requirements Documents:**
 
-* [[About Page Requirements | about-page-requirements]]
-* [[Contact Page Requirements | contact-page-requirements]]
-* [[Content Search Requirements | content-search-requirements]]
-* [[Content Presentation Requirements | content-presentation-requirements]]
-* [[Global Navigation Requirements | global-navigation-requirements]]
-* [[Server Requirements | server-requirements]]
-* [[User Profile Requirements | user-profile-requirements]]
+* [[About Page Requirements | requirements-about-page]]
+* [[Contact Page Requirements | requirements-contact-page]]
+* [[Content Search Requirements | requirements-content-search]]
+* [[Content Presentation Requirements | requirements-content-presentation]]
+* [[Global Navigation Requirements | requirements-global-navigation]]
+* [[Server Requirements | requirements-server]]
+* [[User Profile Requirements | requirements-user-profile]]
 * [[User Review Requirements | requirements-user-review]]
-* [[User Subscription Requirements | user-subscription-requirements]]
+* [[User Subscription Requirements | requirements-user-subscription]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
