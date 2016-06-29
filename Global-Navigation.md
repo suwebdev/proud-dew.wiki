@@ -4,7 +4,7 @@ Global Site Navigation
 
 **Description:**
 
-The global navigation of the site will be optimized based on the the user's screen/open width.  There will be a main navigation bar in the header and footer which lists and provide links the main and subcatories of the site.    
+The global navigation of the site will be optimized based on the the user's screen/window width.  There will be a main navigation bar in the header and footer which lists and provide links the main and subcatories of the site.    
  
 **Requirements**
 
