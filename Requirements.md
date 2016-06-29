@@ -19,7 +19,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [[Global Navigation Requirements | global-navigation-requirements]]
 * [[Server Requirements | server-requirements]]
 * [[User Profile Requirements | user-profile-requirements]]
-* [[User Review Requirements | user-review-requirements]]
+* [[User Review Requirements | requirements-user-review]]
 * [[User Subscription Requirements | user-subscription-requirements]]
 
 ## User Stories
