@@ -8,10 +8,7 @@
 
 * List of acceptance criteria.
 
-
 ---
-***
-___
 
 ## US-2
 
@@ -23,7 +20,4 @@ ___
 
 * List of acceptance criteria.
 
-
 ---
-***
-___
