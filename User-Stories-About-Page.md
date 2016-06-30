@@ -31,7 +31,7 @@
 
 ## US-3
 
-### User Story: Contacting Magazine
+## User Story: Contacting Magazine
 
 **Story:** As a user, I want to contact the magazine, so that my question gets resolved.
 
