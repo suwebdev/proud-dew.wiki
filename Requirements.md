@@ -29,6 +29,7 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Access Contact Page | user-story:-access-contact-page]]
 * [[View Contact Page | user-story:-view-contact-page]]
 * [[Contact Magazine | user-story:-contact-magazine]]
+[comment]: <> (This is a comment, it will not be included)
 * [[Create Review | user-story:-create-review]]
 * [[Rate Poem | user-story:-rate-poem]]
 * [[Comment Review | user-story:-comment-review]]
