@@ -51,7 +51,7 @@
 
 ## US-4
 
-### User Story: Viewing the Contact Page
+### User Story: Viewing1 the Contact Page
 
 **Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
 
@@ -66,7 +66,7 @@
 
 ## US-5
 
-### User Story: Viewing the Contact Page
+### User Story: Viewing2 the Contact Page
 
 **Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
 
@@ -81,7 +81,7 @@
 
 ## US-6
 
-### User Story: Viewing the Contact Page
+### User Story: Viewing3 the Contact Page
 
 **Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
 
