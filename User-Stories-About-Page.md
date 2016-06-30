@@ -47,9 +47,39 @@
 * When the user clicks on the email link, the appropriate subject field is populated in the email subject field.
 * When the user views the mailing address, they see the correct magazine mailing address.
 
+---
+
 ## US-4
 
+### User Story: Viewing the Contact Page
+
+**Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
+
+**Estimated Size:** ???
+
+**Acceptance Criteria:**
+
+* User can view the contact page.
+* When viewing the contact page, the phone number, email and address of the poetry magazine is visible.
+
 ---
+
+## US-5
+
+### User Story: Viewing the Contact Page
+
+**Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
+
+**Estimated Size:** ???
+
+**Acceptance Criteria:**
+
+* User can view the contact page.
+* When viewing the contact page, the phone number, email and address of the poetry magazine is visible.
+
+---
+
+## US-6
 
 ### User Story: Viewing the Contact Page
 
