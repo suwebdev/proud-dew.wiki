@@ -1,4 +1,4 @@
-### User Story - Viewing the Contact Page
+### User Story: Viewing the Contact Page
 
 **Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
 
@@ -11,7 +11,7 @@
 
 ---
 
-### User Story - Accessing the Contact Page
+### User Story: Accessing the Contact Page
 
 **Story:** As a User, I want to have quick access to the contact information, so that I can ask a question.
 
@@ -25,7 +25,7 @@
 
 ---
 
-### User Story - Contacting Magazine
+### User Story: Contacting Magazine
 
 **Story:** As a user, I want to contact the magazine, so that my question gets resolved.
 
