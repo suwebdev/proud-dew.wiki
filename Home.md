@@ -21,4 +21,4 @@ Please explore all of the pages in this Wiki to review all of the information av
 
 ## Miscellaneous Links
 
-* [Markdown Cheatsheet - adam p](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
