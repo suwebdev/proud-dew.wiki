@@ -27,6 +27,6 @@ Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
 * [[Accessing the Contact Page | user-stories-about-page#us-2]]
-* [[Contacting the Contact Page | user-stories-about-page#user-story-\--contacting-magazine]]
-* [[Viewing the Contact Page | user-stories-about-page#user-story-\--viewing-the-contact-page]]
+* [Contacting the Contact Page](user-stories-about-page#user-story-\--contacting-magazine)
+* [Viewing the Contact Page](user-stories-about-page#user-story-\--viewing-the-contact-page)
 * [Contacting the Contact Page](user-stories-about-page#user-story-\--contacting-magazine)
