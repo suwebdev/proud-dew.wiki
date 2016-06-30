@@ -16,4 +16,3 @@ The following documents are optional.
 * [[Server User Stories | user-stories-server]]
 * [[User Profile User Stories | user-stories-user-profile]]
 * [[User Review User Stories | user-stories-user-review]]
-* [[User Subscription User Stories | user-stories-user-subscription]]
