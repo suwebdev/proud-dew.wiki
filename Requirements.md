@@ -26,6 +26,7 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
-* [Accessing the Contact Page](user-stories-about-page#user-story-\--accessing-the-contact-page)
-* [Viewing the Contact Page](user-stories-about-page#user-story-\--viewing-the-contact-page)
-* [Contacting the Magazine](user-stories-about-page#user-story-\--contacting-magazine)
+#### Contact Page
+* [Accessing the Contact Page](user-story:-accessing-the-contact-page)
+* [Viewing the Contact Page](user-story:-viewing-the-contact-page)
+* [Contacting the Magazine](user-story:-contacting-magazine)
