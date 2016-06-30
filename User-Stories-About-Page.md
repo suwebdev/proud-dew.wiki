@@ -43,47 +43,7 @@
 
 ---
 
-## US-4
 
-### User Story: Viewing1 the Contact Page
 
-**Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
 
-**Estimated Size:** ???
 
-**Acceptance Criteria:**
-
-* User can view the contact page.
-* When viewing the contact page, the phone number, email and address of the poetry magazine is visible.
-
----
-
-## US-5
-
-### User Story: Viewing2 the Contact Page
-
-**Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
-
-**Estimated Size:** ???
-
-**Acceptance Criteria:**
-
-* User can view the contact page.
-* When viewing the contact page, the phone number, email and address of the poetry magazine is visible.
-
----
-
-## US-6
-
-### User Story: Viewing3 the Contact Page
-
-**Story:** As a User, I want to view the contact page, so that I can determine how to contact the magazine.
-
-**Estimated Size:** ???
-
-**Acceptance Criteria:**
-
-* User can view the contact page.
-* When viewing the contact page, the phone number, email and address of the poetry magazine is visible.
-
----
