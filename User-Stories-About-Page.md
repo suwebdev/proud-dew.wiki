@@ -28,9 +28,6 @@
 * When a user clicks on the link to the contact page, they are taken to the contact page.
 
 ---
-
-## US-3
-
 ### User Story: Contacting Magazine
 
 **Story:** As a user, I want to contact the magazine, so that my question gets resolved.
