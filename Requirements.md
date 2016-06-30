@@ -31,7 +31,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Contact Magazine | user-story:-contact-magazine]]
 * [[Create Review | user-story:-create-review]]
 * [[Rate Poem | user-story:-rate-poem]]
-[//]: # (Review User Stories)
 * [[Comment Review | user-story:-comment-review]]
 * [[Comment Comment | user-story:-comment-comment]]
 * [[Edit Review | user-story:-edit-review]]
