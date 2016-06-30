@@ -2,7 +2,7 @@
 
 **Description:**
 
-A user can find a site content using the search field.
+A user can find site content using the search field.
 
 **Requirements**
 
