@@ -30,5 +30,5 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Contacting the Contact Page | user-stories-about-page#us-4]]
 * [[Contacting the Contact Page | user-stories-about-page#user-story%3A-contacting-magazine]]
 * [[Contacting the Contact Page | user-stories-about-page#User-Story%3A-Contacting-Magazine]]
-* [[Contacting the Contact Page | user-stories-about-page#contacting-magazine]]
+* [[Contacting the Contact Page | user-stories-about-page#us3]]
 * [[Viewing the Contact Page | user-stories-about-page#us-1]]
