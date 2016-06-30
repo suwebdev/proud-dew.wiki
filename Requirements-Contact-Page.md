@@ -2,7 +2,7 @@
 
 **Description:**
 
-A user can determine how to contact the Magazine by finding information on contact page.
+A user can determine how to contact the Magazine by finding information on the contact page.
 
 **Requirements**
 
