@@ -20,7 +20,6 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 * [[Server Requirements | requirements-server]]
 * [[User Profile Requirements | requirements-user-profile]]
 * [[User Review Requirements | requirements-user-review]]
-* [[User Subscription Requirements | requirements-user-subscription]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
