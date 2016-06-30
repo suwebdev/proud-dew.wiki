@@ -2,7 +2,7 @@ Welcome to the User Stories hub.
 
 This was created to all you to store your user stories in a single document (optional). 
 
-This doesn't replace the requirement to create your User Story in it individual page and provide a link to the document in the [[User Stories | user-story-template]] section of the [[Requirements | user-story-template]] page. To create your User Story use the required format reflected in the [[User Story Template | user-story-template]] 
+This doesn't replace the requirement to create your User Story in an individual page and provide a link to that document in the [[User Stories | requirements#user-stories]] section of the [[Requirements | user-story-template]] page. To create your User Story use the required format reflected in the [[User Story Template | requirements]] 
 
 The following documents are optional.
 
