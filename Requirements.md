@@ -25,11 +25,9 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
-[//]: # (Server User Stories)
 * [[View Public Website | user-story:-view-public-website]]
 * [[Access Contact Page | user-story:-access-contact-page]]
 * [[View Contact Page | user-story:-view-contact-page]]
-[//]: # (Contact Page User Stories)
 * [[Contact Magazine | user-story:-contact-magazine]]
 * [[Create Review | user-story:-create-review]]
 * [[Rate Poem | user-story:-rate-poem]]
