@@ -29,6 +29,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Accessing the Contact Page | user-stories-about-page#us-2]]
 * [[Contacting the Contact Page | user-stories-about-page#user-story:-contacting-magazine]]
 * [[Viewing the Contact Page | user-stories-about-page#us-1]]
-[Contacting the Contact Page](user-stories-about-page#us-2)
-[Contacting the Contact Page](User-Stories-About-Page#US-2)
-[Contacting the Contact Page](User-Stories-About-Page#User-Story%3A-Contacting-Magazine)
+* [Contacting the Contact Page](user-stories-about-page#us-2)
+* [Contacting the Contact Page](User-Stories-About-Page#US-2)
+* [Contacting the Contact Page](User-Stories-About-Page#User-Story%3A-Contacting-Magazine)
