@@ -28,6 +28,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[View Public Website | user-story:-view-public-website]]
 * [[Accessing the Contact Page | user-stories-about-page#us-2]]
 * [[Contacting the Contact Page | user-stories-about-page#us-4]]
-* [[Contacting the Contact Page | user-stories-about-page#user-story:-contacting-magazine]]
+* [[Contacting the Contact Page | user-stories-about-page#user-story%3A-contacting-magazine]]
 * [[Contacting the Contact Page | user-stories-about-page#contacting-magazine]]
 * [[Viewing the Contact Page | user-stories-about-page#us-1]]
