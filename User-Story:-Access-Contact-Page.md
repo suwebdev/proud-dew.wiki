@@ -1,6 +1,6 @@
 **Story:** As a User, I want to have quick access to the contact information, so that I can ask a question.
 
-**Estimated Size:** ???
+**Estimated Size:** XS
 
 **Acceptance Criteria:**
 
