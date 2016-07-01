@@ -24,6 +24,10 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
+* [[Find Poem By First Line | User-Story-Navigation2]]
+* [[Find Poem By Subject Matter | User-Story-Navigation]]
+* [[Save Poem to User Profile | User-Story-Navigation3]]
+* [[Contact Site Admin | User-Story-Navigation4]]
 * [[View Public Website | user-story:-view-public-website]]
 * [[Access Contact Page | user-story:-access-contact-page]]
 * [[View Contact Page | user-story:-view-contact-page]]
