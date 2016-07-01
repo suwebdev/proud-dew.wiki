@@ -12,12 +12,33 @@ Want to contribute? Thanks! Use the [[Requirements Template | requirements-templ
 
 **Requirements Documents:**
 
-* [[Content Presentation Requirements | content-presentation-requirements]]
-* [[Server Requirements | server-requirements]]
-* [[User Profile Requirements | user-profile-requirements]]
-* [[User Review Requirements | user-review-requirements]]
+* [[About Page Requirements | requirements-about-page]]
+* [[Contact Page Requirements | requirements-contact-page]]
+* [[Content Search Requirements | requirements-content-search]]
+* [[Content Presentation Requirements | requirements-content-presentation]]
+* [[Global Navigation Requirements | requirements-global-navigation]]
+* [[Server Requirements | requirements-server]]
+* [[User Profile Requirements | requirements-user-profile]]
+* [[User Review Requirements | requirements-user-review]]
 
 ## User Stories
 Please use the User Story Template to submit user stories and link them here.
 
 * [[View Public Website | user-story:-view-public-website]]
+* [[Access Contact Page | user-story:-access-contact-page]]
+* [[View Contact Page | user-story:-view-contact-page]]
+* [[Contact Magazine | user-story:-contact-magazine]]
+* [[Create Review | user-story:-create-review]]
+* [[Rate Poem | user-story:-rate-poem]]
+* [[Comment Review | user-story:-comment-review]]
+* [[Comment Comment | user-story:-comment-comment]]
+* [[Edit Review | user-story:-edit-review]]
+* [[Delete Review | user-story:-delete-review]]
+* [[Like Review | user-story:-like-review]]
+* [[Like Comment | user-story:-like-comment]]
+* [[Review Abuse | user-story:-review-abuse]]
+* [[Comment Abuse | user-story:-comment-abuse]]
+* [[Approve Review | user-story:-approve-review]]
+* [[Approve Comment | user-story:-approve-comment]]
+
+
