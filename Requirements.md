@@ -45,5 +45,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Approve Review | user-story:-approve-review]]
 * [[Approve Comment | user-story:-approve-comment]]
 * [[Profile Picture | user-story:-profile-picture]]
+* [[Add Bio | user-story:-add-bio]]
 
 
