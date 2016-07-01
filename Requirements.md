@@ -44,5 +44,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Comment Abuse | user-story:-comment-abuse]]
 * [[Approve Review | user-story:-approve-review]]
 * [[Approve Comment | user-story:-approve-comment]]
+* [[Profile Picture | user-story:-profile-picture]]
 
 
