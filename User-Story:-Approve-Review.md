@@ -1,4 +1,4 @@
-**Story:** As an Administrator, I want ensure the review is appropriate, so that quality of the reviews is maintained.
+**Story:** As an Administrator, I want to review and approve each review, so I can ensure the quality of reviews is maintained.
 
 **Estimated Size:** ???
 
@@ -8,3 +8,4 @@
 * The administrator can approve the review by click on approve button.
 * The administrator can deny the review by click on deny button.
 * An email is sent to the user stating their review is approved.
+* The administrator can mark a reviewer as spam
