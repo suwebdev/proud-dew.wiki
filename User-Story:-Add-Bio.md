@@ -1,6 +1,6 @@
 **Story:** As a User, I want to add a bio, so other users can read about me.
 
-**Estimated Size:** sm
+**Estimated Size:** SM. Basic input form. Could add validation for content.
 
 **Acceptance Criteria:**
 
