@@ -1,6 +1,6 @@
 **Story:** As a User, I want to adjust privacy settings, so I know who can see my profile content.
 
-**Estimated Size:** xl. Creating the UI will be fast; changing the backend would be slow
+**Estimated Size:** Front end, this is SM. It's a drop down, with the preference saved in JS. Back end would involve hiding content based on user network/preferences, so LG for the whole project.
 
 **Acceptance Criteria:**
 * User can select a dropdown menu to choose who can see their profile
