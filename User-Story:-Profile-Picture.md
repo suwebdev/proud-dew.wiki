@@ -1,6 +1,6 @@
 **Story:** As a User, I want to change my profile so I can keep my photo up to date.
 
-**Estimated Size:** lg or xl because the option to crop or move the photo before uploading could be long.
+**Estimated Size:** From what I found online, [uploading a file](http://www.w3schools.com/php/php_file_upload.asp) from user's computer involves PHP, so I'd suggest LG. If there's an option to crop or adjust the photo, it could be XL.
 
 **Acceptance Criteria:**
 
