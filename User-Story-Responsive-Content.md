@@ -11,3 +11,6 @@
 * Featured poems will resize to fit the dimensions of popular screen sizes.
 
 * When on mobile, the grid of images will stack on top of each other so that the user can easily scroll down the page to view images.
+
+
+Page By Jeff Bigler
