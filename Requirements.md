@@ -49,3 +49,6 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Privacy Settings | user-story:-privacy-settings]]
 * [[Email Settings | user-story:-email-settings]]
 * [[Featured Poems | user-story-Featured-Poems]]
+* [[Image Grid | user-story-Image-Grid]]
+* [[Responsive Content | user-story-Responsive-Content]]
+* [[Poem Search Display | user-story-Poem-Search-Display]]
