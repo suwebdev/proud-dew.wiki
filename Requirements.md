@@ -48,4 +48,4 @@ Please use the User Story Template to submit user stories and link them here.
 * [[Add Bio | user-story:-add-bio]]
 * [[Privacy Settings | user-story:-privacy-settings]]
 * [[Email Settings | user-story:-email-settings]]
-
+* [[Featured Poems | user-story-Featured-Poems]]
