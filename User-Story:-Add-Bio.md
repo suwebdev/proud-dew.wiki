@@ -1,6 +1,6 @@
 **Story:** As a User, I want to add a bio, so other users can read about me.
 
-**Estimated Size:** SM. Basic input form. Could add validation for content.
+**Estimated Size:** SM. Votes: Sunny - S, Maggie - S, Jeff - S, Ty - S.
 
 **Acceptance Criteria:**
 
