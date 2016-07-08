@@ -1,6 +1,6 @@
 **Story:** As a User, I want to customize the type and frequency of emails I get, so I can stay informed.
 
-**Estimated Size:** This is a series of radio buttons. Front end is MD. Backend means moving them out of database list.. probably still MD.
+**Estimated Size:** S. Votes: Sunny - S, Maggie - S, Jeff - S, Ty - S.
 
 **Acceptance Criteria:**
 * User can select a checkbox to opt-in to a type of email
