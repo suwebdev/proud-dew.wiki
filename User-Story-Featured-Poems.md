@@ -13,3 +13,6 @@
 * Users can click on the thumbnail to go to that featured poem.
 
 * Once at the featured poem, the poem and image should take up most of the page so viewers can easily read the poem and view the image of art at the same time.
+
+
+Page By Jeff Bigler
