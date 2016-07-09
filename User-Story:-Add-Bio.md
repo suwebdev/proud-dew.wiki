@@ -7,3 +7,5 @@
 * User can add text to a form field labeled for writing bio content
 * User can save the content
 * Saved content shows in the field
+
+Author: Maggie
