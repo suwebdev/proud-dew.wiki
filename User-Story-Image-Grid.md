@@ -2,7 +2,7 @@
 
 **Story:** As a user, I want to be able to view, save and gain information on images of art.
 
-**Estimate Size:** Medium
+**Estimate Size:** Sm. Votes: Sunny - Sm, Maggie - Sm, Ty -Sm, Jeff -Sm
 
 **Acceptance Criteria:**
 
