@@ -6,3 +6,5 @@
 * User can select a dropdown menu to choose who can see their profile
 * The preference is saved and the user can see it from the Settings page
 * User can click to see a preview of how their profile looks to others, according to their current privacy setting
+
+Author: Maggie
