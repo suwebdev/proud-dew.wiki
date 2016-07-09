@@ -2,7 +2,7 @@
 
 **Story:** As a user, I want to be able to easily view featured poems.
 
-**Estimate Size:** Sm. Votes: Sunny - sm, Maggie - sm, Ty -sm, Jeff -s
+**Estimate Size:** Sm. Votes: Sunny - Sm, Maggie - Sm, Ty -Sm, Jeff -Sm
 
 **Acceptance Criteria:**
 
