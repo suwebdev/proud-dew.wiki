@@ -15,4 +15,4 @@
 * Users can filter images by style.
 
 
-Page By Jeff Bigler
+Author: Jeff Bigler
