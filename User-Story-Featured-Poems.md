@@ -2,7 +2,7 @@
 
 **Story:** As a user, I want to be able to easily view featured poems.
 
-**Estimate Size:** Medium
+**Estimate Size:** Sm. Votes: Sunny - sm, Maggie - sm, Ty -sm, Jeff -s
 
 **Acceptance Criteria:**
 
@@ -15,4 +15,4 @@
 * Once at the featured poem, the poem and image should take up most of the page so viewers can easily read the poem and view the image of art at the same time.
 
 
-Page By Jeff Bigler
+Author: Jeff Bigler 
