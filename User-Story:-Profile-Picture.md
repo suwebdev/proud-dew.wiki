@@ -9,3 +9,4 @@
 * User can move or crop the photo so they can choose how the photo appears in the icon.
 * User can see a preview of the photo on the Profile page.
 
+Author: Maggie
