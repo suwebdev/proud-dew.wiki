@@ -1,6 +1,6 @@
 **Story:** As a User, I want comment on a review, so that I can show my agreement or disagreement.
 
-**Estimated Size:** ???
+**Estimated Size:** Medium
 
 **Acceptance Criteria:**
 
