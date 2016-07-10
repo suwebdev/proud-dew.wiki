@@ -1,10 +1,8 @@
 # Ty's 3 User Stories - Estimating Sizing
 
 ## User Story 1 - User create a Poem Review
-* [[Contacting the Contact Page | user-stories-about-page#user-story%3A-contacting-magazine]]
-* [[Contacting the Contact Page222 | user-story%3A-create-review]]
 * [[Create Review | user-story:: create-review]]
-* [[Rate Review | user-story:: rate-review]]
+* [[Rate Poem | user-story:: rate-poem]]
 * [[Comment Review | user-story:: comment-review]]
 
 
