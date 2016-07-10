@@ -10,7 +10,7 @@ The purpose of this project is to create an engaging online archive of poetry an
 * [[PDG Poetry Product Workflow | pdg-poetry-product-workflow]]
 * [[Requirements | requirements]]
 * [[User Stories | requirements#user-stories]]
-* [[User Story Hub | user-story-hub]]
+
 
 
 Please explore all of the pages in this Wiki to review all of the information available about this project.
@@ -19,8 +19,8 @@ Please explore all of the pages in this Wiki to review all of the information av
 
 * [[Milestone Document | milestones]] 
 * [Planning Document](https://docs.google.com/document/d/1m7xerNBTSDDFwveGLBAKL2rUSKTx-r-TnmrZ4E0sU2c/edit)
-* [7 week schedule](https://1drv.ms/u/s!AnE3tCUNAHWggfxRnURKGqM8-5acXw)
-* [Wireframes](https://1drv.ms/u/s!AnE3tCUNAHWggfxqX7yNW4bLqIM7qw)
+* [7 week schedule plus](https://1drv.ms/u/s!AnE3tCUNAHWggfxRnURKGqM8-5acXw)
+
 
 
 ## Miscellaneous Links
