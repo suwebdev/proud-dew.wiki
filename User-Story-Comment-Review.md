@@ -9,3 +9,5 @@
 * The user is can post the comment by clicking a post button.
 * The user is can cancel out by clicking a cancel button.
 * The comment is not made public until reviewed and approved by an administrator.
+
+**Author:** Ty
