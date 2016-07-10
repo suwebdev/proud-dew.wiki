@@ -1,6 +1,6 @@
 ## [[User Story 1 - Create Review | user-story create-review]]
 
-**Description**:
+**Description**:<br>
 The user can add a review by clicking a button located at the bottom of the poem container. Upon clicking the button, the user is sent to a form in a separate page where a review is created using a text area field.
 
 **Sizing Estimate**:
