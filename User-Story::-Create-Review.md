@@ -1,6 +1,6 @@
 **Story:** As a User, I want create a review, so others can read it.
 
-**Estimated Size:** SMALL
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 
