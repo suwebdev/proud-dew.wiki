@@ -31,7 +31,7 @@ Ty
 A user can comment on a review by selecting a 'comment' button below the review.
 
 **Sizing Estimate**:<br>
-Each member of the team agreed that the relative size for this User Story is MEDIUM.
+Each member of the team agreed that the relative size for this User Story is MEDIUM.<br>
 (Jeff, Maggie, Sunny, and Ty voted MEDIUM)<br>
 
 **Author**:<br>
