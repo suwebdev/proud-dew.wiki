@@ -7,8 +7,8 @@ _Task, % complete, Notes_
 
 **Ty's Tasks**
 _Task, % complete, Notes_
-* Create sizing for 3 stories
-* Create tasks for sprint backlog
+* Create sizing for 3 stories --COMPLETE
+* Create tasks for sprint backlog -- 25%. I plan on completing this task by Tuesday Evening, 7/12.
 
 **Sunny's Tasks**
 _Task, % complete, Notes_
