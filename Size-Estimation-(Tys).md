@@ -29,7 +29,7 @@ Ty
 
 **Description:**<br>
 A user can comment on a review by selecting a 'comment' button below the review. 
-This task US is dependent upon a review first being created. For this to be coded, the review user story must be completed.
+This user story is dependent upon a the 'create review' user story. For this to be coded, the review user story must be completed.
 
 **Sizing Estimate:**<br>
 Each member of the team agreed that the relative size for this User Story is MEDIUM.<br>
