@@ -4,7 +4,7 @@
 The user can add a review by clicking a button located at the bottom of the poem container. Upon clicking the button, the user is sent to a form in a separate page where a review is created using a text area field.
 
 **Sizing Estimate**:<br>
-Each member of the team agreed the relative size for this User Story is SMALL.
+Each member of the team agreed the relative size for this User Story is SMALL.<br>
 (Jeff, Maggie, Sunny, and Ty voted SMALL)
 
 **Author**:<br>
@@ -19,7 +19,7 @@ After selecting the 'review' button, the user is presented with the option to ra
 The team discussed the relationship between reviewing and rating a poem. It was agreed that the user can leave a rating without leaving a review.
 
 **Sizing Estimate**:<br>
-Each member of the team agreed the relative size for this User Story is SMALL.
+Each member of the team agreed the relative size for this User Story is SMALL.<br>
 (Jeff, Maggie, Sunny, and Ty voted SMALL)
 
 **Author**:<br>
@@ -32,7 +32,7 @@ A user can comment on a review by selecting a 'comment' button below the review.
 
 **Sizing Estimate**:<br>
 Each member of the team agreed that the relative size for this User Story is MEDIUM.
-(Jeff, Maggie, Sunny, and Ty voted MEDIUM)
+(Jeff, Maggie, Sunny, and Ty voted MEDIUM)<br>
 
 **Author**:<br>
 Ty
