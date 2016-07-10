@@ -1,6 +1,6 @@
 **Story:** As a User, I want rate the poem, so that others can get idea of poem's quality.
 
-**Estimated Size:** ???
+**Estimated Size:** Small
 
 **Acceptance Criteria:**
 
