@@ -3,7 +3,7 @@
 Description:
 The user can add a review by clicking a button located at the bottom of the poem container. Upon clicking the button, the user is sent to a form in a separate page where a review is created using a text area field.
 
-Sizing Estimate:
+*Sizing Estimate*:
 Each member of the team agreed the relative size for this User Story is SMALL.
 (Jeff, Maggie, Sunny, and Ty voted SMALL)
 
