@@ -11,6 +11,47 @@
 ## User Story 3 - User comments on a Poem Review
 
 
+* [[Contacting the Contact Page | user-stories-about-page#user-story%3A-contacting-magazine]]
+* [[Contacting the Contact Page | user-stories-about-page#User-Story%3A-Contacting-Magazine]]
+
+* [[Contacting the Contact Page | user-stories-about-page%3AViewing-the-About-Page]]
+* [[Contacting the Contact Page | user-stories-about-page#/--Accessing-the-Contact-Page]]
+* [[Contacting the Contact Page | user-stories-about-page%3A/--Accessing-the-Contact-Page]]
+* [[Contacting the Contact Page | user-stories-about-page%3A-Accessing-the-Contact-Page]]
+
+
+
+User Story: Viewing the About Page
+
+Story: As a User, I want to view the about page, so that I can find details of the organization.
+
+Estimated Size: ???
+
+Acceptance Criteria:
+
+User can view the about page.
+When viewing the about page, the mission statement is displayed.
+When viewing the about page, a brief history of the organization is displayed.
+When viewing the about page, a list of editors is displayed.
+When viewing the about page, a list of contributors is displayed.
+User Story - Accessing the Contact Page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ### User Story: Create Review
