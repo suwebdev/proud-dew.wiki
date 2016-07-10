@@ -2,8 +2,7 @@
 
 **Estimated Size:** Small
 
-**Acceptance Criteria:**
-
+**Acceptance Criteria:**<br>
 * User can easily locate the 'Create Review' button.
 * When the user clicks on a Review they are taken to create form without errors.
 * The user cannot added a review until after they rate the article.
@@ -12,3 +11,5 @@
 * The User can easily locate the post and cancel buttons.
 * The review is not made public until reviewed and approved by an administrator.
 * User can click a Preview button to see how the comment will appear publicly.
+
+**Author:** Ty
