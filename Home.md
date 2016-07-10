@@ -19,7 +19,7 @@ Please explore all of the pages in this Wiki to review all of the information av
 
 * [[Milestone Document | milestones]] 
 * [Planning Document](https://docs.google.com/document/d/1m7xerNBTSDDFwveGLBAKL2rUSKTx-r-TnmrZ4E0sU2c/edit)
-* [7 week schedule](https://onedrive.live.com/redir?page=view&resid=A075000D25B43771!32337&authkey=!AJ1EShqjPPuWnF8)
+* [7 week schedule](https://1drv.ms/u/s!AnE3tCUNAHWggfxRnURKGqM8-5acXw)
 * [Wireframes](https://1drv.ms/u/s!AnE3tCUNAHWggfxqX7yNW4bLqIM7qw)
 
 
