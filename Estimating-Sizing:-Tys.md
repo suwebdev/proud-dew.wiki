@@ -7,7 +7,7 @@ Sizing Estimate:
 Each member of the team agreed the relative size for this User Story is SMALL.
 (Jeff, Maggie, Sunny, and Ty voted SMALL)
 
-## [[User Story 2 - Rate Poem | user-story:: rate-poem]]
+## [[User Story 2 - Rate Poem | user-story: rate-poem]]
 
 Description:
 After selecting the 'review' button, the user is presented with the option to rate the poem. The poem is rated by selecting from five star icons.
@@ -19,7 +19,7 @@ Sizing Estimate:
 Each member of the team agreed the relative size for this User Story is SMALL.
 (Jeff, Maggie, Sunny, and Ty voted SMALL)
 
-## [[User Story 3 - Comment Review | user-story:: comment-review]]
+## [[User Story 3 - Comment Review | user-story: comment-review]]
 
 Description:
 A user can comment on a review by selecting a 'comment' button below the review.
