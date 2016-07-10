@@ -14,7 +14,7 @@
 
 ---
 
-### User Story: Accessing the Contact Page
+### User Story - Accessing the Contact Page
 
 **Story:** As a User, I want to easy access to the contact information, so that I save time.
 
