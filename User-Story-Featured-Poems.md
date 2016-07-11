@@ -12,7 +12,7 @@
 
 * Featured poems will be displayed as links in a grid fashion.
 
-*Users can click on a featured poem to view the poem on it's own page.
+* Users can click on a featured poem to view the poem on it's own page.
 
 
 Author: Jeff Bigler 
