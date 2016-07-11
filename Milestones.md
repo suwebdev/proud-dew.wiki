@@ -17,5 +17,5 @@ _Task, % complete, Notes_
 
 **Jeff's Tasks**
 _Task, % complete, Notes_
-* Create sizing for 3 stories
-* Create tasks for sprint backlog
+* Create sizing for 3 stories --COMPLETE
+* Create tasks for sprint backlog -- 50%. I have the list of tasks but still need to do a formal write up and add it to the wiki.
