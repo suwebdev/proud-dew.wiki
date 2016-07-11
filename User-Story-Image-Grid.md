@@ -1,18 +1,17 @@
 **User Story:** Image Grid
 
-**Story:** As a user, I want to be able to view, save and gain information on images of art.
+**Story:** As a user, I want to be able to view a list of poems that were in an issue of the magazine.
 
 **Estimate Size:** Sm. Votes: Sunny - Sm, Maggie - Sm, Ty -Sm, Jeff -Sm
 
 **Acceptance Criteria:**
 
-* Users can click on an image displayed to enlarge the image.
+* Users can click on the image of the magazine issue to enlarge the image.
 
-* Users can click on a drop down menu located on each image to display information about the image such as: name of piece, artist name, etc..
+* Users can click on a drop down menu located on each image to display the list of poems in that issue.
 
-* Users can filter images by artist.
+* User can click on a poem from the list to view that poem.
 
-* Users can filter images by style.
 
 
 Author: Jeff Bigler
