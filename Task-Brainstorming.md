@@ -6,4 +6,5 @@ Instructions for Week 4: Create at least two (2) Issues in your Group project's 
 * Create save button 
 * Save form content locally, have it load when the page loads
 * Create security preferences drop down list
+Votes from the team: 
 
