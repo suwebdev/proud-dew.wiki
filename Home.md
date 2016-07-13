@@ -9,7 +9,7 @@ The purpose of this project is to create an engaging online archive of poetry an
 
 * [[PDG Poetry Product Workflow | pdg-poetry-product-workflow]]
 * [[Requirements | requirements]]
-* [[User Stories | requirements#user-stories]]
+* [[User Stories | User Stories]]
 * [[Task Brainstorming | Task Brainstorming]]
 
 
