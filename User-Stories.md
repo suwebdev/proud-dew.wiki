@@ -1,6 +1,3 @@
-## User Stories
-Please use the User Story Template to submit user stories and link them here.
-
 * [[Find Poem By First Line | User-Story-Navigation-2]]
 * [[Find Poem By Subject Matter | User-Story-Navigation]]
 * [[Save Poem to User Profile | User-Story-Navigation-3]]
