@@ -20,4 +20,4 @@ User Story: [[Image Grid | user-story-Image-Grid]]
 3. Create individual pages for poems in issue to be linked to.
 4. Create event to enlarge image of magazine issue when users click on it. 
 
-Votes from team: Jeff - 1,2.
+Votes from team: Jeff - 1,2. Maggie -agreed these two are priorities 1,2.
