@@ -27,3 +27,5 @@ Please explore all of the pages in this Wiki to review all of the information av
 ## Miscellaneous Links
 
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
+* [Mastering Issues](https://guides.github.com/features/issues/)
+* [Intro to Issues & Milestones - youtube](https://www.youtube.com/watch?v=9SZSHGA95x4)
