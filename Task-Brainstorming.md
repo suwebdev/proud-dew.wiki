@@ -27,7 +27,7 @@ Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2.
 
 1. Add 'review' button below poem container. ([[US | user-story-create-review]], [[size | size-estimation-ty]])
 2. Create poem review form. ([[US | user-story-create-review]], [[size | size-estimation-ty]])
-3. Add 5 stars in review form for poem rating. ([[US | user-story-create-poem]], [[size | size-estimation-ty]])
+3. Add 5 stars in review form for poem rating. ([[US | user-story-rate-poem]], [[size | size-estimation-ty]])
 4. Add 'delete' review button ([[US | user-story-create-review]], [[size | size-estimation-ty]])
 
 Votes from team: Jeff - . Maggie - .  Sunny - . Ty - 1,2.
