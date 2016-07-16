@@ -7,7 +7,7 @@ Instructions for Week 4: Create at least two (2) Issues in your Group project's 
 3. Save form content locally, have it load when the page loads  
 4. Create security preferences drop down list  
 
-Votes from the team: Maggie - 1,2.  Jeff - 1,2. Ty - 1,2.
+Votes from the team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2.
 
 
 ---
@@ -20,4 +20,15 @@ User Story: [[Image Grid | user-story-Image-Grid]]
 3. Create individual pages for poems in issue to be linked to.
 4. Create event to enlarge image of magazine issue when users click on it. 
 
-Votes from team: Jeff - 1,2. Maggie -agreed these two are priorities 1,2. Ty - 1,2.
+Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2.
+
+---
+**List of Ty's possible tasks**
+
+1. Add 'review' button below poem container. ([[US | user-story-add-review]])
+2. Create poem review form. ([[US | user-story-add-review]])
+3. Add 5 stars in review form for poem rating. ([[US | user-story-rate-poem]])
+4. Add 'delete' review button ([[US | user-story-add-review]])
+
+Votes from team: Jeff - . Maggie - .  Sunny - . Ty - 1,2.
+
