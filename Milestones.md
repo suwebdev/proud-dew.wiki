@@ -8,7 +8,7 @@ _Task, % complete, Notes_
 **Ty's Tasks**
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
-* Create tasks for sprint backlog -- 25%. I plan on completing this task by Tuesday Evening, 7/12.
+* Create tasks for sprint backlog -- 50%. I have a prelim list. Need to get agreement form team. One of my tasks is expected to be creating a review form interface. However, in order to implement this, I will need to implement one of Jeff's tasks (# 3 on his list). Therefore, these two are likely the two tasks that I will commit to in the upcoming scrum.
 
 **Sunny's Tasks**
 _Task, % complete, Notes_
