@@ -8,7 +8,8 @@ _Task, % complete, Notes_
 **Ty's Tasks**
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
-* Create tasks for sprint backlog -- 50%. I have a prelim list. Need to get agreement form team. One of my tasks is expected to be creating a review form interface. However, in order to implement this, I will need to implement one of Jeff's tasks (# 3 on his list). Therefore, these two are likely the two tasks that I will commit to in the upcoming scrum.
+* Create tasks for sprint backlog -- 50%. I have a prelim list. <br>One of expected tasks is creating a review form interface. However, in order to implement this, I will need to implement one of Jeff's tasks (# 3 on his list). Therefore, these two are likely the two expected tasks I will commit to in the upcoming scrum. <br>
+I Need to get agreement from the team, then I will move a head on finalizing my tasks and add them to our github issue and milestones.
 
 **Sunny's Tasks**
 _Task, % complete, Notes_
