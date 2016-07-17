@@ -24,8 +24,10 @@ Please explore all of the pages in this Wiki to review all of the information av
 
 
 
-## Miscellaneous Links
+## Miscellaneous Reference Links
 
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
+* [Branch & Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 * [Mastering Issues](https://guides.github.com/features/issues/)
 * [Intro to Issues & Milestones - youtube](https://www.youtube.com/watch?v=9SZSHGA95x4)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#hr)
+
