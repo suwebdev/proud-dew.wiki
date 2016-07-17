@@ -30,5 +30,5 @@ Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2 (for Jeff); 3 (fo
 3. Add 5 stars in review form for poem rating. ([[US | user-story-rate-poem]], [[size | size-estimate-ty]])
 4. Add 'delete' review button ([[US | user-story-create-review]], [[size | size-estimate-ty]])
 
-Votes from team: Jeff - . Maggie - .  Sunny - . Ty - 1,2,3.
+Votes from team: Jeff - . Maggie - 1, 2.  Sunny - . Ty - 1,2,3.
 
