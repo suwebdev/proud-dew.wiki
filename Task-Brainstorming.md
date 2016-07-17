@@ -20,7 +20,7 @@ User Story: [[Image Grid | user-story-Image-Grid]]
 3. Create individual pages for poems in issue to be linked to.
 4. Create event to enlarge image of magazine issue when users click on it. 
 
-Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2.
+Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2 (for Jeff); 3 (for Ty)
 
 ---
 **List of Ty's possible tasks**
