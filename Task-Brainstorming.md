@@ -25,7 +25,7 @@ Votes from team: Jeff - 1,2. Maggie - 1,2.  Sunny - . Ty - 1,2 (for Jeff); 3 (fo
 ---
 **List of Ty's possible tasks**
 
-1. Create individual pages for poems in issue to be linked to (also in Jeff's list)  ([[US | user-story-Image-Grid]], [[size | size-estimate--jeff]])
+1. Create individual pages for poems in issue to be linked to (also in Jeff's list)  ([[US | user-story-Image-Grid]], [[size | size-estimate---jeff]])
 2. Create poem review form. ([[US | user-story-create-review]], [[size | size-estimate-ty]])
 3. Add 5 stars in review form for poem rating. ([[US | user-story-rate-poem]], [[size | size-estimate-ty]])
 4. Add 'delete' review button ([[US | user-story-create-review]], [[size | size-estimate-ty]])
