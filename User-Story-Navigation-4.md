@@ -8,8 +8,8 @@ As a site visitor, I want to contact the site administrator, so that I can give 
 
 **Acceptance Criteria:**
 
-1. users can click/mouseover the menu labeled about located at the top of any page in the navigation section
-2. alternatively, users can also click on a link labeled "about" in the footer to navigate to the poems page 
+1. users can click/mouseover the menu labeled "about" located at the top of any page in the navigation section
+2. alternatively, users can also click on a link labeled "about" in the footer to navigate to the about page 
 
 * the user is then taken to the about paage
 
