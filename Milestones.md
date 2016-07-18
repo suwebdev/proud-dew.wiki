@@ -8,8 +8,13 @@ _Task, % complete, Notes_
 **Ty's Tasks**
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
-* Create tasks for sprint backlog -- 50%. I have a prelim list. <br> - One of my expected tasks is creating a review form interface. However, in order to implement this, I will need to also implement one of Jeff's tasks (# 3 on his list). Therefore, these two tasks are likely the two expected tasks I will commit to in the upcoming scrum. <br> - 
-I Need to get agreement from the team, then I will move a head on finalizing my tasks and add them to our github issue and milestones.
+* Create tasks for sprint backlog -- COMPLETE. 
+   - Voted on other members tasks
+   - With voting (mostly complete) on my tasks
+   - Created 'issues' for each task.
+* Working on Code -- 1%
+  - Repo code cloned to my development workstation
+  - Created branches for each task
 
 **Sunny's Tasks**
 _Task, % complete, Notes_
