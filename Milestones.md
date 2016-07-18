@@ -5,7 +5,7 @@ _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
 * Create tasks for sprint backlog -- COMPLETE
 * Work on tasks - 30%. 
-- Have created one branch and completed 80% of code for one task. 
+  - Created one branch and completed 80% of code for one task. 
 
 **Ty's Tasks**
 _Task, % complete, Notes_
