@@ -8,7 +8,7 @@ _Task, % complete, Notes_
 **Ty's Tasks**
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
-* Create tasks for sprint backlog -- COMPLETE. 
+* Create tasks for sprint backlog --COMPLETE. 
    - Voted on other members tasks
    - With voting (mostly complete) on my tasks
    - Created 'issues' for each task.
