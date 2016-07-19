@@ -37,7 +37,7 @@ Votes from team: Jeff - 1,2 . Maggie - 1, 2.  Sunny - 1, 2. Ty - 1,2,3.
 ---
 **List of Sunny's possible tasks**
 
-User Stories 
+User Stories: 
 1. [[Find Poem by Subject Matter | User-Story-Navigation]]
 2. [[Contact Site Admin | User-Story-Navigation-4]]
 
