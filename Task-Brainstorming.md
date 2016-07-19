@@ -46,5 +46,5 @@ User Stories:
 3. Add a footer and link to the poem and about page at the bottom of the page
 4. Add a form to show required fields and send button to show a way to contact site admin 
 
-Votes from team: Jeff -   Maggie -   Sunny - 1,4. Ty - 1,4. 
+Votes from team: Jeff - 1,4  Maggie -   Sunny - 1,4. Ty - 1,4. 
 
