@@ -14,7 +14,7 @@ _Task, % complete, Notes_
    - Voted on other members tasks
    - With voting (mostly complete) on my tasks
    - Created 'issues' for each task.
-* Working on Code -- 1%
+* Task code development -- 1%
   - Repo code cloned to my development workstation
   - Created branches for each task
 
