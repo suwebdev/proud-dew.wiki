@@ -4,8 +4,8 @@
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
 * Create tasks for sprint backlog -- COMPLETE
-* Work on tasks - 30%. 
-  - Created one branch and completed 80% of code for one task. 
+* Work on tasks - 90%. 
+  - Created 3 branches. For Email Preferences there's some styling work still needed.
 
 **Ty's Tasks**
 _Task, % complete, Notes_
