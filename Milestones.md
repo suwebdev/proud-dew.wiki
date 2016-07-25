@@ -11,12 +11,7 @@ _Task, % complete, Notes_
 _Task, % complete, Notes_
 * Create sizing for 3 stories --COMPLETE
 * Create tasks for sprint backlog --COMPLETE. 
-   - Voted on other members tasks
-   - With voting (mostly complete) on my tasks
-   - Created 'issues' for each task.
-* Task code development -- 1%
-  - Repo code cloned to my development workstation
-  - Created branches for each task
+* Task code development --COMPLETE. 
 
 **Sunny's Tasks**
 _Task, % complete, Notes_
